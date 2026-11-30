@@ -1,6 +1,6 @@
 name: Pangolin Site
 slug: pangolin_site
-version: "1.0.0"
+version: "1.0.1"
 description: Pangolin site tunnel (Newt)
 url: https://github.com/andrewshaodev/ha-apps
 arch:
@@ -18,7 +18,9 @@ options:
   endpoint: ""
   site_id: ""
   site_secret: ""
+  mtu: 1200
 schema:
   endpoint: str
   site_id: str
   site_secret: password
+  mtu: int(576,1500)
