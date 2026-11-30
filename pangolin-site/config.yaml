@@ -1,0 +1,24 @@
+name: Pangolin Site
+slug: pangolin_site
+version: "1.0.0"
+description: Pangolin site tunnel (Newt)
+url: https://github.com/andrewshaodev/ha-apps
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: false
+host_network: true
+privileged:
+  - NET_ADMIN
+devices:
+  - /dev/net/tun
+options:
+  endpoint: ""
+  site_id: ""
+  site_secret: ""
+schema:
+  endpoint: str
+  site_id: str
+  site_secret: password
